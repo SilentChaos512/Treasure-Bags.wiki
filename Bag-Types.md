@@ -4,6 +4,10 @@ Bag type files should be placed in `data/*/treasurebags/bag_types`, where `*` is
 
 > If you are not familiar with creating data packs, read about them [here](https://minecraft.gamepedia.com/Data_pack).
 
+## Bag Type ID
+
+You will need to know the bag type ID in some cases, such as when writing loot tables to drop bags. In general, if you have a file located at `data/namespace/treasurebags/bag_types/file.json`, the ID would be `namespace:file`. You _could_ organize bag types in additional folders, which would become part of the ID (i.e. `namespace:folder/file`). For simplicity, just put everything in one folder.
+
 # JSON Format
 
 * `displayName` - The name of the item
