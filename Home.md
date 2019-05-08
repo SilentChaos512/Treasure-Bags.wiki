@@ -6,8 +6,9 @@ To get started creating your own data pack, I recommend reading these pages (in 
 
 1. [Bag Types](https://github.com/SilentChaos512/Treasure-Bags/wiki/Bag-Types)
 2. [Dropping Bags](https://github.com/SilentChaos512/Treasure-Bags/wiki/Dropping-Bags)
+3. [Crafting with Bags](https://github.com/SilentChaos512/Treasure-Bags/wiki/Crafting-with-Bags) (Optional, v0.3.0+)
 
-Updated for version 0.1.0. If something seems out-of-date, let me know (Discord link below)
+Updated for version 0.3.0. If something seems out-of-date, let me know (Discord link below)
 
 # Contact
 
