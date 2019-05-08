@@ -1,7 +1,3 @@
-# NOTE
-
-At time of writing, **these features are NOT YET AVAILABLE** (currently, version 0.2.0 is the latest release). It will come out sometime soon, just writing this while I have time.
-
 # Introduction
 
 Treasure Bags add a new ingredient type and two new recipe types (shaped and shapeless) to allow treasure bags to be used in recipes. These recipes extend the vanilla shaped and shapeless recipes, so their format is very similar and JEI can understand them. JEI can also tell different bag types apart.
