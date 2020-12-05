@@ -1,12 +1,16 @@
-To drop treasure bags, you must do so with loot tables. Currently this means overriding the loot tables for individual entities (or if using Scaling Health, there are some loot tables for broad mob categories). The next release will address this issue in some way, perhaps adding some loot tables similar to Scaling Health's.
+# Rarity and Entity Groups
+
+In version 1.3.0 and higher, all bags will drop from different types of entities (mobs) based on their rarity. Each group has a loot table, which you can override to customize drop rates.
+
+Entity group loot tables are found here: [1.16.x](https://github.com/SilentChaos512/Treasure-Bags/tree/1.16.x/src/generated/resources/data/treasurebags/loot_tables/entity_group)
 
 # Loot Function
 
-Treasure Bags adds a loot function which will set the bag type (as all bags are a single item). You must use this function to get the correct bag type. The function name is `treasurebags:set_bag_type` and it has one property, `type`, which is the bag type ID. See the example below.
+For more control, there is a loot function which will set the bag type (as all bags are a single item). You must use this function to get the correct bag type. The function name is `treasurebags:set_bag_type` and it has one property, `type`, which is the bag type ID. See the example below.
 
 # An Example
 
-This is an example from a data pack I am working on. This particular file (which is the bat loot table) has a single pool with one entry, which has a 10% drop rate with a 2.5% bonus per looting level, as well as requiring a player kill. You can of course omit these conditions if you like. You would probably want a much lower drop rate for most bags as well, maybe 1~5%.
+This particular file (which is the bat loot table) has a single pool with one entry, which has a 10% drop rate with a 2.5% bonus per looting level, as well as requiring a player kill. You can of course omit these conditions if you like. You would probably want a much lower drop rate for most bags as well, maybe 1~5%.
 
 Note that if you have more than one treasure bag entry in a pool, **you need to include the** `entryName` **property** with a unique value for each entry. This is needed anytime you have multiple entries of the same item.
 
