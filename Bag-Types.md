@@ -10,6 +10,7 @@ You will need to know the bag type ID in some cases, such as when writing loot t
 
 # JSON Format
 
+* `group` (string) - A group identifier for the bag type. Can be any string. The mod's config file allows entire groups to be easily disabled. All built-in bag types are in the "default" and "example" groups, so avoid assigning those to your bags. The "example" group is disabled by default.
 * `displayName` (text component object) - The name of the item (typically `{"text": "My Bag's Name"}`)
 * `lootTable` (string) - The ID of the loot table the bag uses
 * `rarity` (string) - The rarity of the bag, which affects drop chances and name color (string property, typically: common, uncommon, rare, epic)
@@ -28,6 +29,7 @@ The color properties can be hex codes or CSS color names. For hex codes, the "#"
 
 ```json
 {
+  "group": "my_bag_group",
   "displayName": {
     "text": "My Custom Bag"
   },
